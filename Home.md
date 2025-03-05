@@ -9,25 +9,25 @@
 
 ---
 
+
 ## 2. Django Development Core
 
-### [What is Django and how does it work?](what-is-django)
-### [How do Models, Views, and Templates (MVT) work together?](models-views-templates)
-## Working with Django
+### [[What is Django and how does it work?|what-is-django]]
+### [[How do Models, Views, and Templates (MVT) work together?|models-views-templates]]
+
+### **Working with Django**
 - [[What are Django Forms, and how do I handle user input?|django-forms-user-input]]
 - [[How do Django Signals work, and how can they help in this project?|django-signals]]
 - [[How does Django Middleware work, and when should I use it?|django-middleware]]
 - [[How do I create a reusable Django app?|reusable-django-apps]]
 
-## Database & Performance
+### **Database & Performance**
 - [[How do I work with Django QuerySets and ORM efficiently?|django-querysets-orm]]
 - [[How can I optimize database queries in Django?|optimize-database-queries]]
 
-## Learning & Reading Django Code
+### **Learning & Reading Django Code**
 - [[What is the best way to learn Django?|best-way-to-learn-django]]
 - [[What are the best open-source Django projects to read and learn from?|best-django-code-to-read]]
-
----
 
 ## 3. User Authentication & Security
 
