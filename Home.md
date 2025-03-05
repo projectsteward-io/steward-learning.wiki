@@ -9,49 +9,102 @@
 
 ---
 
-## 2. Open Source Contribution Guide
-
-### [What are branching strategies in open-source projects?](branching-strategies)
-### [How do I write good commit messages?](good-commit-messages)
-### [What are pull requests, and how do I conduct a code review?](pull-requests-and-code-reviews)
-### [How do I handle merge conflicts in Git?](handle-merge-conflicts)
-
----
-
-## 3. Django Development Core
+## 2. Django Development Core
 
 ### [What is Django and how does it work?](what-is-django)
-### [What are Models, Views, and Templates in Django?](models-views-templates)
-### [How do I set up a Django environment?](set-up-django-environment)
-### [What is Django Admin, and how do I use it effectively?](using-django-admin)
+### [How do Models, Views, and Templates (MVT) work together?](models-views-templates)
+### [What are Django Forms, and how do I handle user input?](django-forms-user-input)
+### [How do Django Signals work, and how can they help in this project?](django-signals)
+### [How does Django Middleware work, and when should I use it?](django-middleware)
+### [How do I create a reusable Django app?](reusable-django-apps)
+### [How do I work with Django QuerySets and ORM efficiently?](django-querysets-orm)
+### [How can I optimize database queries in Django?](optimize-database-queries)
 
 ---
 
-## 4. Steward-Specific Features
+## 3. User Authentication & Security
+
+### [How do I implement Django’s built-in authentication system?](django-authentication)
+### [How do I create custom user models in Django?](custom-user-models)
+### [What is Role-Based Access Control (RBAC), and how do I implement it?](role-based-access-control)
+### [How do I secure user sessions and authentication tokens?](secure-authentication)
+### [How do I implement Two-Factor Authentication (2FA) in Django?](django-2fa)
+### [How do I handle password resets and user account recovery?](password-reset-recovery)
+### [How do I store and hash passwords securely in Django?](secure-password-storage)
+
+---
+
+## 4. Building APIs & Integrations
+
+### [What is Django REST Framework (DRF), and why should I use it?](django-rest-framework)
+### [How do I build a REST API in Django?](building-rest-api)
+### [How do I handle authentication in Django REST Framework?](drf-authentication)
+### [How do I use JSON Web Tokens (JWT) for authentication?](jwt-authentication-django)
+### [How can Steward integrate with third-party services?](third-party-integrations)
+### [What is API Rate Limiting, and how do I implement it?](api-rate-limiting)
+### [How do I document an API using Swagger/OpenAPI in Django?](api-documentation)
+
+---
+
+## 5. Steward-Specific Features
 
 ### [How do I build the Worker Dashboard?](build-worker-dashboard)
-### [How do I create a grievance and feedback system in Django?](create-grievance-feedback-system)
-### [How do I store and retrieve data securely?](store-retrieve-data-securely)
+### [How do I allow workers to submit grievances & feedback?](grievance-feedback-submission)
+### [How do I store user submissions securely in Django?](secure-user-submissions)
+### [How do I build an anonymous feedback system in Django?](anonymous-feedback)
+### [How do I create a system for voting on grievances?](grievance-voting-system)
+### [How do I send email notifications from Django?](sending-email-django)
+### [How can I moderate user-submitted content?](moderate-user-content)
 
 ---
 
-## 5. Advanced Development & Deployment
+## 6. Leveraging AI for Steward
+
+### [How can AI improve worker feedback analysis?](ai-feedback-analysis)
+### [How do I use AI to categorize and prioritize grievances?](ai-categorization)
+### [Can AI assist in auto-generating reports?](ai-auto-reports)
+### [How do I use AI for code generation and debugging?](ai-for-coding)
+### [How can AI detect harmful or inappropriate submissions?](ai-content-moderation)
+### [How can AI automate responses to common user questions?](ai-auto-responses)
+
+---
+
+## 7. Advanced Development & Deployment
 
 ### [How do I deploy a Django app to AWS?](deploy-django-app-aws)
-### [What is the best way to scale Django for large user bases?](scale-django-large-user-bases)
-### [How do I secure APIs and authenticate users?](secure-apis-authentication)
+### [How do I set up an AWS RDS database for Django?](aws-rds-django)
+### [What are the best practices for Django security in production?](django-security-best-practices)
+### [How do I implement caching in Django with Redis?](django-caching-redis)
+### [What is Celery, and how do I use it for background tasks?](celery-background-tasks)
+### [How do I use Django with WebSockets for real-time features?](django-websockets)
+### [How do I handle large-scale file uploads in Django?](django-file-uploads)
 
 ---
 
-## 6. Community & Governance
+## 8. Community & Governance
 
-### [How do I handle multiple contributors in a project?](handle-multiple-contributors)
-### [What are the best practices for encouraging community engagement?](encourage-community-engagement)
-### [How can I attract funding and ensure the sustainability of open-source projects?](attract-funding-sustainability)
+### [How do I manage multiple contributors in an open-source project?](open-source-collaboration)
+### [How do I encourage community adoption and engagement?](community-engagement)
+### [What are the best ways to maintain transparency in open-source projects?](open-source-transparency)
+### [How do I handle feature requests and issue tracking?](feature-requests-issues)
+### [How do I prevent governance conflicts in an open-source project?](prevent-governance-conflicts)
 
 ---
 
-## 7. Next Steps & Resources
+## 9. Investor-Focused Questions
 
-### [How do I stay involved in the Steward community?](stay-involved-steward-community)
-### [What are the next steps for my development journey with Steward?](next-steps-development-journey)
+### [What is the long-term vision for Project Steward?](long-term-vision)
+### [How will Project Steward generate revenue while staying mission-driven?](generate-revenue)
+### [What makes Project Steward an attractive investment opportunity?](investment-opportunity)
+### [How does Steward measure success and track impact?](measure-success)
+### [What are the biggest challenges Steward faces in scaling?](scaling-challenges)
+### [What are the barriers to entry in the worker advocacy space?](barriers-to-entry)
+### [How does Steward ensure regulatory compliance and data security?](regulatory-compliance)
+### [What is Steward’s roadmap for the next 3-5 years?](steward-roadmap)
+
+---
+
+## 10. Next Steps & Resources
+
+### [How do I stay involved in the Steward community?](stay-involved-steward)
+### [What are the next steps for my development journey with Steward?](next-steps-development)
