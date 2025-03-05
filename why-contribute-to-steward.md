@@ -13,7 +13,7 @@ Whether you're a **developer, designer, worker, or advocate**, your contribution
 ### 1. **Empower Workers Through Technology**
 Steward provides **visualization tools** that help workers see their networks, grievances, and workplace dynamics in real time. Your contributions help refine these tools and make them **more intuitive, accessible, and effective**.
 
-### 2. **Revolutionize Workplace Organizing**
+### 2. **Reinvigor Workplace Organizing**
 Traditional organizing methods rely on **word-of-mouth, meetings, and paperwork**. Steward introduces **network mapping, digital grievance handling, and collective bargaining support**—making organizing **smarter and more efficient**.
 
 ### 3. **Support Unofficial Authority Structures**
