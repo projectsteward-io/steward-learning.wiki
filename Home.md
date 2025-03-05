@@ -13,8 +13,8 @@
 ## 2. Django Development Core
 ## 2. Django Development Core
 
-### [[What is Django and how does it work?|what-is-django]]
-### [[How do Models, Views, and Templates (MVT) work together?|models-views-templates]]
+### [What is Django and how does it work?|what-is-django]
+### [How do Models, Views, and Templates (MVT) work together?|models-views-templates]
 
 ### Working with Django
 ### [[What are Django Forms, and how do I handle user input?|django-forms-user-input]]
