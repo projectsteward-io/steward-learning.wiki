@@ -16,7 +16,7 @@
 ### [How do Models, Views, and Templates (MVT) work together?](models-views-templates)
 
 ### Working with Django
-### [[What are Django Forms, and how do I handle user input?](django-forms-user-inputs)
+### [What are Django Forms, and how do I handle user input?](django-forms-user-inputs)
 ### [How do Django Signals work, and how can they help in this project?](django-signals)
 ### [How does Django Middleware work, and when should I use it?](django-middleware)
 ### [How do I create a reusable Django app?](reusable-django-apps)
