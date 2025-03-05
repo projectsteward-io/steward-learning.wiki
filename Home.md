@@ -12,14 +12,14 @@
 
 ## 2. Django Development Core
 ### Django Basics
-- [[What is Django and how does it work?|what-is-django]]
-- [[How do Models, Views, and Templates (MVT) work together?|models-views-templates]]
+[[What is Django and how does it work?|what-is-django]]
+[[How do Models, Views, and Templates (MVT) work together?|models-views-templates]]
 
 ### Working with Django
-- [[What are Django Forms, and how do I handle user input?|django-forms-user-input]]
-- [[How do Django Signals work, and how can they help in this project?|django-signals]]
-- [[How does Django Middleware work, and when should I use it?|django-middleware]]
-- [[How do I create a reusable Django app?|reusable-django-apps]]
+[[What are Django Forms, and how do I handle user input?|django-forms-user-input]]
+[[How do Django Signals work, and how can they help in this project?|django-signals]]
+[[How does Django Middleware work, and when should I use it?|django-middleware]]
+[[How do I create a reusable Django app?|reusable-django-apps]]
 
 ### Database & Performance
 - [[How do I work with Django QuerySets and ORM efficiently?|django-querysets-orm]]
