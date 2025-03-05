@@ -4,6 +4,8 @@
 
 **Project Steward** is a platform designed to enhance worker empowerment by providing tools that facilitate **grievance handling, collective action, and self-organization**. At its core, Steward leverages **network structures and visualizations** to help workers understand their power, navigate workplace challenges, and engage in collective bargaining effectively.
 
+Corporations were once institutions that served a multitude of stakeholders—workers, communities, and the public good. Over the past 40 years, they have shifted towards a shareholder-driven economy, prioritizing short-term profits over long-term investment in workers and society. Steward aims to remind corporate institutions of their broader responsibility by giving workers a voice and a platform to push back against extractive corporate practices.
+
 ---
 
 ## Core Concepts
