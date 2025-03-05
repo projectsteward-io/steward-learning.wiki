@@ -40,3 +40,7 @@ Millions of workers in **low-wage, high-turnover industries** find themselves **
 ### 10. **Address the Downsides of Corporate Competition & Data Mismanagement**
 Corporations prioritize **efficiency, automation, and cost-cutting**, often at the expense of their workers. **Steward gives workers the tools to push back against exploitative policies driven by algorithmic scheduling, aggressive performance metrics, and data mismanagement.** 
 
+### 11. **Remind Corporations of Their Original Purpose**
+Corporations were once institutions that served a **multitude of stakeholders**—workers, communities, and the public good. Over the past **40 years**, they have shifted towards a **shareholder-driven economy**, prioritizing short-term profits over long-term investment in workers and society. Steward aims to **remind corporate institutions of their broader responsibility** by giving workers a voice and a platform to push back against extractive corporate practices.
+
+
