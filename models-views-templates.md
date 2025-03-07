@@ -15,7 +15,7 @@ Models define how data is stored in your database. They are Python classes that 
 - Django's **Object-Relational Mapping (ORM)** allows interaction with the database without writing raw SQL.
 
 ### Example Model (models.py)
-```python
+python
 from django.db import models
 
 class Worker(models.Model):
@@ -26,6 +26,7 @@ class Worker(models.Model):
 
     def __str__(self):
         return self.name
+
 Explanation:
 Worker is a model representing a table in the database.
 CharField, EmailField, and DateTimeField define different data types.
