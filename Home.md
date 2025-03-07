@@ -68,12 +68,16 @@
 
 ## 6. Leveraging AI for Steward
 
-### [How can AI improve worker feedback analysis?](ai-feedback-analysis)
-### [How do I use AI to categorize and prioritize grievances?](ai-categorization)
-### [Can AI assist in auto-generating reports?](ai-auto-reports)
-### [How do I use AI for code generation and debugging?](ai-for-coding)
-### [How can AI detect harmful or inappropriate submissions?](ai-content-moderation)
-### [How can AI automate responses to common user questions?](ai-auto-responses)
+### [How can AI improve worker feedback analysis?](https://github.com/your-repo/wiki/AI-Worker-Feedback)
+### [How do I use AI to categorize and prioritize grievances?](https://github.com/your-repo/wiki/AI-Grievance-Categorization)
+### [Can AI assist in auto-generating reports?](https://github.com/your-repo/wiki/AI-Report-Generation)
+### [How do I use AI for code generation and debugging?](https://github.com/your-repo/wiki/AI-Coding)
+### [How can AI detect harmful or inappropriate submissions?](https://github.com/your-repo/wiki/AI-Content-Moderation)
+### [How can AI automate responses to common user questions?](https://github.com/your-repo/wiki/AI-Chatbot)
+### [What are the best AI tools for developers in open-source projects?](https://github.com/your-repo/wiki/AI-Tools)
+### [How do I fine-tune AI models for Steward-specific needs?](https://github.com/your-repo/wiki/Fine-Tuning-AI)
+### [How do I ensure AI-generated code is secure and reliable?](https://github.com/your-repo/wiki/AI-Code-Security)
+
 
 ---
 
