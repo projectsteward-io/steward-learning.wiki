@@ -15,7 +15,8 @@ Models define how data is stored in your database. They are Python classes that 
 - Django's **Object-Relational Mapping (ORM)** allows interaction with the database without writing raw SQL.
 
 ### Example Model (models.py)
-python
+
+```python
 from django.db import models
 
 class Worker(models.Model):
@@ -26,6 +27,7 @@ class Worker(models.Model):
 
     def __str__(self):
         return self.name
+```
 
 Explanation:
 Worker is a model representing a table in the database.
@@ -39,7 +41,7 @@ When a user requests a page, Django maps the request to a specific view function
 Views query the database using models and pass data to templates for rendering.
 
 Example View (views.py)
-python
+```python
 
 from django.shortcuts import render
 from .models import Worker
@@ -47,6 +49,7 @@ from .models import Worker
 def worker_list(request):
     workers = Worker.objects.all()  # Fetch all workers from the database
     return render(request, 'worker_list.html', {'workers': workers})
+```
 Explanation:
 
 The worker_list view retrieves all worker data from the database.
@@ -58,7 +61,7 @@ Templates define how data is displayed using Django’s templating engine.
 Templates are HTML files with Django template tags ({{ }} and {% %}).
 They receive data from views and dynamically render it.
 Example Template (worker_list.html)
-html
+```html
 
 <!DOCTYPE html>
 <html>
@@ -74,6 +77,7 @@ html
     </ul>
 </body>
 </html>
+```
 
 Explanation:
 {% for worker in workers %} loops through the data passed from the view.
