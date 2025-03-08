@@ -5,60 +5,57 @@ The modern labor market is increasingly shaped by **declining unionization**, **
 
 To strengthen worker power, we must understand the forces shaping labor markets and explore **collective solutions** to rebalance power in favor of workers.
 
----
-
 ## Topics
 
-### [1. The State of Worker Power](./The-State-of-Worker-Power)
-- What is the current unionization rate, and how does it compare historically?
-- Why has union membership declined?
-- What industries still have strong unions, and what can we learn from them?
-- How do high unionization rates impact wages and job security?
+### [1. Why Do Workers Need More Collective Bargaining Power?](./Why-Do-Workers-Need-More-Collective-Bargaining-Power)
+- What historical examples show that **strong unions** create better wages and job security?
+- What are the **common anti-union tactics** used by employers today?
+- How can **workers organize** in non-traditional workplaces (gig work, remote work, tech)?
+- How can **collective bargaining evolve** for the modern economy?
 
-### [2. Collective Bargaining and Unionization](./Collective-Bargaining-and-Unionization)
-- What are the benefits of collective bargaining?
-- How does collective bargaining affect corporate decision-making?
-- What legal barriers exist to forming a union?
-- How do labor laws in the U.S. compare to other countries?
-- What strategies have successfully increased union membership?
+### [2. How Can We Increase Unionization Rates?](./How-Can-We-Increase-Unionization-Rates)
+- What **policies** or laws have successfully boosted union membership?
+- Why do some **countries have higher union density** than others?
+- What are the **biggest obstacles** preventing workers from joining or forming unions?
+- What **new strategies** can help workers organize in anti-union industries?
+- How can workers fight **right-to-work laws** and other union-busting policies?
 
-### [3. Technology and Data in the Workplace](./Technology-and-Data-in-the-Workplace)
-- How do employers use data and technology to manage workers?
-- What is algorithmic management, and why is it controversial?
-- How can workers counteract employer surveillance?
-- What are examples of worker-led tech initiatives?
+### [3. How Is Data & Technology Being Used Against Workers?](./How-Is-Data-and-Technology-Being-Used-Against-Workers)
+- How do **AI and workplace surveillance** impact worker autonomy and bargaining power?
+- What **examples** show how employers use technology to suppress unions?
+- What **laws or policies** could limit employer surveillance and data-driven exploitation?
+- How can **workers and unions use technology** to **counter** employer surveillance?
 
-### [4. The Shareholder Economy: Capital vs. Labor](./Shareholder-Economy-Capital-vs-Labor)
-- How has the shareholder economy shifted corporate priorities?
-- What is the impact of stock buybacks on wages and job security?
-- How do executive pay structures prioritize profit over workers?
-- What policies could rebalance power between labor and capital?
-- How do pension funds and worker ownership models fit into this?
+### [4. How Does the Shareholder Economy Harm Workers?](./How-Does-the-Shareholder-Economy-Harm-Workers)
+- How does **corporate focus on shareholder value** lead to lower wages and job cuts?
+- What are the effects of **stock buybacks** on worker pay and union power?
+- How does **corporate structure (public vs. private)** affect worker conditions?
+- What policies could **shift economic benefits from shareholders to workers**?
 
-### [5. Protecting Workers from Competition](./Protecting-Workers-from-Competition)
-- How does globalization impact job security?
-- In what ways does corporate outsourcing weaken worker power?
-- How does the gig economy create a race to the bottom for wages?
-- Should governments intervene to limit excessive labor market competition?
-- What historical examples show that protecting workers from competition can be effective?
+### [5. How Can Workers Be Protected from Hyper-Competition?](./How-Can-Workers-Be-Protected-from-Hyper-Competition)
+- How does **outsourcing and globalization** weaken worker power?
+- What are the risks of **excessive labor market competition** (gig work, contract labor)?
+- Should there be **restrictions on corporate outsourcing** to protect domestic workers?
+- How have past **worker protection policies** (trade rules, job guarantees) succeeded or failed?
 
-### [6. Corporate Tax Reform and Worker Power](./Corporate-Tax-Reform-and-Worker-Power)
-- How do current corporate tax structures favor capital over labor?
-- What tax policies could incentivize higher wages and better benefits?
-- How does corporate tax evasion impact worker rights and public services?
-- What are examples of corporate tax reform improving worker conditions?
-- Could tax policies be used to support unions and collective bargaining?
+### [6. How Can Corporate Tax Reform Be Used to Help Workers?](./How-Can-Corporate-Tax-Reform-Be-Used-to-Help-Workers)
+- How do **corporate tax cuts** benefit shareholders but not workers?
+- What tax policies could **incentivize companies** to pay higher wages?
+- Should companies be **taxed more if they suppress union activity**?
+- What are examples of **corporate tax structures** that helped workers?
 
-### [7. Solutions and the Future of Work](./Solutions-and-the-Future-of-Work)
-- What policies have successfully increased union membership?
-- How can labor movements adapt to the gig economy and remote work?
-- What role do worker cooperatives play in a more equitable economy?
-- How can public policy create more democratic workplaces?
-- What role do workers play in shaping economic policies?
+### [7. What is the Future of Labor Organizing?](./What-Is-the-Future-of-Labor-Organizing)
+- What lessons can be learned from **new labor movements** (Starbucks, Amazon, etc.)?
+- Can **worker cooperatives and employee ownership** be a model for stronger labor power?
+- How can unions **adapt to AI, automation, and the remote economy**?
+- What **policy changes** could create a new wave of labor empowerment?
 
 ---
 
-## Next Steps
+## **Next Steps**
 - Contribute to the discussion on **how to increase worker power**.
 - Research and add case studies of **successful worker movements**.
 - Explore **policy ideas** for corporate tax reform and union growth.
+
+---
+[Back to Project Steward Home](../Home)
