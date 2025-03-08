@@ -6,9 +6,9 @@ Welcome to the Steward Learning Hub! This is the central place for contributors 
 
 ## Sections
 
-- [Code Development](Code-Development) - Learn how to contribute technically to Steward.
-- [Labor Issues](Labor-Issues) - Explore labor market challenges and research.
-- [Organizational Development](Organizational-Development) - Learn how to structure and run Steward effectively.
+## [Code Development](Code-Development) - Learn how to contribute technically to Steward.
+## [Labor Issues](Labor-Issues) - Explore labor market challenges and research.
+## [Organizational Development](Organizational-Development) - Learn how to structure and run Steward effectively.
 
 ---
 
