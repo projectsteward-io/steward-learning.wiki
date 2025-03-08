@@ -1,6 +1,6 @@
 # Steward Learning Hub
 
-Welcome to the Steward Learning Hub! This is the central place for contributors to learn about **Project Steward**, whether through **technical development**, **labor market research**, or **organizational development**.
+Welcome to the Steward Learning Hub. This is the central place for contributors to learn about **Project Steward**, whether through **technical development**, **labor market research**, or **organizational development**.
 
 ## Sections
 
