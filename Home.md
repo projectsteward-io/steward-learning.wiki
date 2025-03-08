@@ -1,5 +1,18 @@
 # Steward Learning Wiki
 
+# Steward Learning Hub
+
+Welcome to the Steward Learning Hub! This is the central place for contributors to learn about **Project Steward**, whether through **technical development**, **labor market research**, or **organizational development**.
+
+## Sections
+
+- [Code Development](Code-Development) - Learn how to contribute technically to Steward.
+- [Labor Issues](Labor-Issues) - Explore labor market challenges and research.
+- [Organizational Development](Organizational-Development) - Learn how to structure and run Steward effectively.
+
+---
+
+CODE DEVELOPMENT 
 ## 1. Getting Started
 
 ### [What is Project Steward?](what-is-project-steward)
