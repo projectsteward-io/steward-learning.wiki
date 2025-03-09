@@ -7,8 +7,6 @@ Welcome to the Steward Learning Hub. This is the central place for contributors 
 ## [Code Development](Code-Development) - Learn how to contribute technically to Steward.
 ## [Labor Issues](Labor-Issues) - Explore labor market challenges and research.
 ## [Organizational Development](Organizational-Development) - Learn how to structure and run Steward effectively.
-## [The Role of Learners in an AI World](Role-of-Learners-in-AI-World) - Learn how to leverage AI in work and learning 
-
 
 ---
 
