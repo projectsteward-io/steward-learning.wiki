@@ -19,6 +19,8 @@ CODE DEVELOPMENT
 ### [How do I set up a GitHub repository for Steward?](set-up-github-repository)
 ### [What is version control, and why is it important?](what-is-version-control)
 
+### [Is Coding Enjoyable ?](is-coding-enjoyable)
+
 ---
 
 
