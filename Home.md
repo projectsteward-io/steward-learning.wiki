@@ -8,8 +8,8 @@ Welcome to the Steward Learning Hub. This is the central place for contributors 
 ## [Labor Issues](Labor-Issues) - Explore labor market challenges and research.
 ## [Organizational Development](Organizational-Development) - Learn how to structure and run Steward effectively.
 ## [MVP Checklist](mvp-checklist) - Minimal Viable Product checklist 
-
-## [Is Coding + computer science fun, enjoyable, and cool ? ](coding-cool) - Is coding fun and enjoyable and cool ?? 
+---
+## [Is Coding fun, enjoyable, and cool ? ](coding-cool) - Is coding fun and enjoyable and cool ?? 
 ---
 
 CODE DEVELOPMENT 
