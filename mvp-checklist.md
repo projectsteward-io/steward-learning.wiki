@@ -1,4 +1,4 @@
-# Steward MVP Checklist (Interactive)
+# Steward MVP Checklist 
 
 ## Step 1: Project & Environment Setup
 - [Set up fresh Django project locally](guides/setup-django)
