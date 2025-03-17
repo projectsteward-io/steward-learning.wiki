@@ -11,7 +11,6 @@ Welcome to the Steward Learning Hub. This is the central place for contributors 
 ## [Labor Issues](Labor-Issues) - Explore labor market challenges and research.
 ## [Organizational Development](Organizational-Development) - Learn how to structure and run Steward effectively.
 
----
 
 CODE DEVELOPMENT 
 
