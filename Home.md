@@ -9,6 +9,7 @@ This is the central place for contributors to learn about Project Steward, wheth
 
 Check out our Minimum Viable Product (MVP) Checklist—a roadmap and blueprint of what we're building: a valuable and impactful software product. This serves as our guide as we move forward.
 ---
+--- 
 
 ## Sections 
 
