@@ -18,7 +18,7 @@ There are **three main ways** to contribute:
 - Help build the **Worker Dashboard, Feedback System, Authentication, and more**.  
 - Learn **how to set up Steward on your local machine** and start contributing.  
 
-## [Labor Research](labor-research)  
+## [Labor Research](Labor-Issues)  
 - Analyze **labor trends, worker advocacy challenges, and policy insights**.  
 - Support **data-driven decision-making** for the platform.  
 
