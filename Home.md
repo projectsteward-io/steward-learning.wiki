@@ -2,10 +2,10 @@
 
 Welcome to **Project Steward**, an initiative designed to empower workers through transparency, feedback, and organization. This is the central place to learn about the project, whether you're interested in **technical development, labor market research, or organizational growth**.
 
-## [Our Mission & Vision](steward-mission)  
+## 1. ) [Our Mission & Vision](steward-mission)  
 Learn what **Steward is building, why it matters, and how it will help workers.**  
 
-## [Minimum Viable Product (MVP)](mvp-checklist)  
+## 2. ) [Minimum Viable Product (MVP)](mvp-checklist)  
 See **the core features we’re building now** and how you can help.  
 
 ---
