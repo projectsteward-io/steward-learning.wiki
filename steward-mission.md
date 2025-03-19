@@ -20,27 +20,30 @@ Without a **clear picture of worker connections**, building power is **slow, fra
 
 ## **Why This is Needed: Systemic Economic Trends Have Weakened Workers**  
 
-The **economic structure of work has shifted** in ways that make traditional labor organizing **harder than ever** while giving **corporations even greater control over wages, conditions, and employment stability.**  
 
-- **The rise of e-commerce & logistics consolidation**  
-  - Companies like Amazon, Walmart, and Target have **centralized massive supply chains**, where hundreds of thousands of workers are employed in **isolated warehouses** with no easy way to connect.  
-  - Warehouses that employ **600+ workers per facility** should have **enormous collective power**, but most workers **don’t know how many others share their conditions.**  
+The modern economy **fragments and isolates workers**, making traditional labor organizing harder than ever while corporations centralize power, suppress wages, and prevent collective action.  
 
-- **The franchise & gig work model creates worker fragmentation**  
-  - Fast food chains like McDonald’s and Starbucks employ **millions of workers across thousands of locations**, yet franchise models **legally separate stores**, preventing collective bargaining across the company.  
-  - Gig work (Uber, DoorDash, Instacart) is designed to **keep workers atomized**, without a central workplace to organize around.  
+### **E-commerce & Logistics: Scale Without Worker Connection**  
+- Companies like **Amazon, Walmart, and Target** operate massive supply chains where **hundreds of thousands of workers** remain isolated.  
+- Warehouses with **600+ employees** should have **immense bargaining power**, but workers **lack visibility** into their own strength.  
 
-- **Corporate data & surveillance control the workforce**  
-  - Companies **track, optimize, and control** labor through technology, while workers **lack access to information about their own strength.**  
-  - Amazon’s warehouse management systems, McDonald’s scheduling algorithms, and gig work platforms all use **data to squeeze more productivity out of workers**, while keeping labor costs as low as possible.  
+### **Franchise & Gig Work: Designed to Prevent Unity**  
+- **McDonald’s, Starbucks, and fast-food chains** employ **millions** yet use **franchise structures** to block company-wide bargaining.  
+- **Gig workers (Uber, DoorDash, Instacart)** are deliberately **kept atomized**, with no shared workplace to organize around.  
 
-- **Unionization is deliberately made difficult**  
-  - Anti-union tactics—including **stalling, misinformation, and direct retaliation**—slow down or completely block worker-led efforts.  
-  - Companies **spend millions on union-busting consultants** while unions rely on **outdated, slow organizing methods.**  
+### **Corporate Data & Surveillance: A One-Sided Advantage**  
+- Companies **track every worker move**—from Amazon’s warehouse algorithms to McDonald’s scheduling software—to **optimize productivity and suppress labor costs.**  
+- **Workers have no equivalent tools** to measure their strength or coordinate action.  
 
-- **Wages have stagnated while corporate profits soar**  
-  - While corporate revenues and shareholder earnings have **reached historic highs**, wages in **retail, logistics, and service industries remain stagnant.**  
-  - Low-wage jobs with **little security, unpredictable hours, and minimal benefits** dominate key sectors of the economy.  
+### **Unionization: Stalled by Design**  
+- Corporations use **delays, legal loopholes, and retaliation** to weaken organizing efforts.  
+- While **companies spend millions** on union-busting, workers rely on **outdated, slow organizing methods**.  
+
+### **Wages Stagnate While Profits Soar**  
+- Corporate profits and shareholder returns **reach record highs** while wages in **retail, logistics, and services remain stagnant**.  
+- **Low-wage, unstable jobs with few benefits dominate** key industries.  
+
+---
 
 ### **Why Steward is Necessary**  
 Workers **already have power**—but they need **infrastructure to see and use it.**  
