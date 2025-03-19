@@ -1,11 +1,14 @@
-# Steward Learning Hub
+# Steward Learning and Development Hub
 
-Welcome to the Steward Learning Hub. This is the central place for contributors to learn about **Project Steward**, whether through **technical development**, **labor market research**, or **organizational development**.
+This is the central place for contributors to learn about Project Steward, whether through technical development, labor market research, or organizational development.
 
-## Sections
+
+# Minimal Viable Product 
 
 ## [MVP Checklist](mvp-checklist) - Minimal Viable Product checklist 
+
 ---
+## Sections
 
 ## [Code Development](Code-Development) - Learn how to contribute technically to Steward.
 ## [Labor Issues](Labor-Issues) - Explore labor market challenges and research.
