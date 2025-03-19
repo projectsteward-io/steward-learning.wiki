@@ -17,6 +17,34 @@ Workers have collective strength, but they lack the tools to **see it, measure i
 
 Without a **clear picture of worker connections**, building power is **slow, fragmented, and difficult**.  
 
+
+## **Why This is Needed: Systemic Economic Trends Have Weakened Workers**  
+
+The **economic structure of work has shifted** in ways that make traditional labor organizing **harder than ever** while giving **corporations even greater control over wages, conditions, and employment stability.**  
+
+- **The rise of e-commerce & logistics consolidation**  
+  - Companies like Amazon, Walmart, and Target have **centralized massive supply chains**, where hundreds of thousands of workers are employed in **isolated warehouses** with no easy way to connect.  
+  - Warehouses that employ **600+ workers per facility** should have **enormous collective power**, but most workers **don’t know how many others share their conditions.**  
+
+- **The franchise & gig work model creates worker fragmentation**  
+  - Fast food chains like McDonald’s and Starbucks employ **millions of workers across thousands of locations**, yet franchise models **legally separate stores**, preventing collective bargaining across the company.  
+  - Gig work (Uber, DoorDash, Instacart) is designed to **keep workers atomized**, without a central workplace to organize around.  
+
+- **Corporate data & surveillance control the workforce**  
+  - Companies **track, optimize, and control** labor through technology, while workers **lack access to information about their own strength.**  
+  - Amazon’s warehouse management systems, McDonald’s scheduling algorithms, and gig work platforms all use **data to squeeze more productivity out of workers**, while keeping labor costs as low as possible.  
+
+- **Unionization is deliberately made difficult**  
+  - Anti-union tactics—including **stalling, misinformation, and direct retaliation**—slow down or completely block worker-led efforts.  
+  - Companies **spend millions on union-busting consultants** while unions rely on **outdated, slow organizing methods.**  
+
+- **Wages have stagnated while corporate profits soar**  
+  - While corporate revenues and shareholder earnings have **reached historic highs**, wages in **retail, logistics, and service industries remain stagnant.**  
+  - Low-wage jobs with **little security, unpredictable hours, and minimal benefits** dominate key sectors of the economy.  
+
+### **Why Steward is Necessary**  
+Workers **already have power**—but they need **infrastructure to see and use it.**  
+
 ---
 
 ## **The Solution: Making Worker Power Visible**  
