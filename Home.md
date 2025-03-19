@@ -33,7 +33,7 @@ There are **three main ways** to contribute:
 ## Join the Steward Community  
 - Explore **our documentation** and pick a place to contribute.  
 - Join **discussions** and collaborate with others.  
-- Let’s build something meaningful together! 🚀  
+- Let’s build something meaningful together!   
 
 ➡ **[Start Here: Read the Mission & Vision](steward-mission)**  
 ➡ **[Check the MVP Roadmap](mvp-checklist)**  
