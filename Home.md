@@ -12,7 +12,7 @@ See **the core features we’re building now** and how you can help.
 
 ---
 
-# How You Can Contribute  
+# How You Can Contribute:  
 
 There are **three main ways** to contribute:  
 
