@@ -26,6 +26,7 @@ Once workers **see** their power, they can **act on it**.
 
 # **What Comes Next?**
 1️⃣ Power Becomes Visible – Workers can see their numbers & connections for the first time.
+
 2️⃣ Power Becomes Actionable – Networks build organizing strength & negotiating power.
 3️⃣ Power Leads to Action – Over time, Steward will provide tools for grievance handling, shop steward elections, and direct action.
 4️⃣ Steward Complements & Accelerates Unionization – The platform empowers all workers, unionized or not, and helps unions grow stronger, faster.
