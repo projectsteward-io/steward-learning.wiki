@@ -7,15 +7,18 @@ This is the central place for contributors to learn about Project Steward, wheth
 
 ## [MVP Checklist](mvp-checklist) - Minimal Viable Product checklist 
 
+Current Main focus. 
 ---
-## Sections
+
+## Pages
 
 ## [Code Development](Code-Development) - Learn how to contribute technically to Steward.
 ## [Labor Issues](Labor-Issues) - Explore labor market challenges and research.
 ## [Organizational Development](Organizational-Development) - Learn how to structure and run Steward effectively.
 
+---
 
-CODE DEVELOPMENT 
+# CODE DEVELOPMENT 
 
 ## 1. Getting Started
 
