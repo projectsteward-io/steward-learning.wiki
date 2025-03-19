@@ -85,7 +85,7 @@ Workers can see their **numbers, connections, and workplace networks** for the f
 
 ---
 
-## **The application **  
+## The application  
 Steward is a network-based platform designed to make worker power visible by mapping connections between employees within and across workplaces. The core feature is a real-time worker network map, where verified workers can see their co-workers, connect with other locations, and visualize their collective strength. To join, a worker provides authentication to verify their workplace. Once verified, they are added to the Steward Map, where they can see others at their location, explore broader connections within their company, and understand how their workplace fits into the larger labor landscape. Over time, workers at Amazon warehouses, McDonald’s franchises, or Walmart stores will be able to see their numbers, measure their power, and identify potential organizing opportunities.
 
 Beyond visibility, Steward introduces power metrics and actionable tools to help workers coordinate effectively. Metrics like worker density, location strength, and network influence provide insights into bargaining potential. As the network grows, Steward will expand into messaging and coordination tools, allowing workers to communicate securely, organize collective actions, and support unionization efforts. Individual workplaces will also have access to grievance tracking and feedback systems, ensuring local workplace issues can be addressed while building toward larger collective power. Steward is not just an organizing tool—it is a scalable infrastructure for accelerating worker-led movements.  
