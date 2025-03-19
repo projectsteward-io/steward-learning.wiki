@@ -11,7 +11,7 @@ Check out our Minimum Viable Product (MVP) Checklist—a roadmap and blueprint o
 
 
 --- 
-## Sections 
+# Sections 
 
 ## [Code Development](Code-Development) - Learn how to contribute technically to Steward.
 ## [Labor Issues](Labor-Issues) - Explore labor market challenges and research.
