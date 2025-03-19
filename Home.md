@@ -3,14 +3,14 @@
 This is the central place for contributors to learn about Project Steward, whether through technical development, labor market research, or organizational development.
 
 
-## Minimal Viable Product 
+# Minimal Viable Product 
 
-### [MVP Checklist](mvp-checklist) - Minimal Viable Product checklist 
+## [MVP Checklist](mvp-checklist) - Minimal Viable Product checklist 
 
 Check out our Minimum Viable Product (MVP) Checklist—a roadmap and blueprint of what we're building: a valuable and impactful software product. This serves as our guide as we move forward.
----
---- 
 
+
+--- 
 ## Sections 
 
 ## [Code Development](Code-Development) - Learn how to contribute technically to Steward.
