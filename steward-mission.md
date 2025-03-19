@@ -18,7 +18,7 @@ Workers have collective strength, but they lack the tools to **see it, measure i
 Without a **clear picture of worker connections**, building power is **slow, fragmented, and difficult**.  
 
 
-## **Why This is Needed: Systemic Economic Trends Have Weakened Workers**  
+### **Why This is Needed: Systemic Economic Trends Have Weakened Workers**  
 
 
 The modern economy **fragments and isolates workers**, making traditional labor organizing harder than ever while corporations centralize power, suppress wages, and prevent collective action.  
@@ -43,12 +43,11 @@ The modern economy **fragments and isolates workers**, making traditional labor 
 - Corporate profits and shareholder returns **reach record highs** while wages in **retail, logistics, and services remain stagnant**.  
 - **Low-wage, unstable jobs with few benefits dominate** key industries.  
 
----
-
 ### **Why Steward is Necessary**  
 Workers **already have power**—but they need **infrastructure to see and use it.**  
 
 ---
+
 
 ## **The Solution: Making Worker Power Visible**  
 Steward solves this problem by **building a real-time worker network map**—making **connections and collective strength visible for the first time.**  
