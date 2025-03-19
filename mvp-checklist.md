@@ -1,5 +1,8 @@
 # **Steward MVP Checklist**
 
+https://github.com/projectsteward-io/steward-platform
+
+
 ## **Step 1: Project & Environment Setup**
 - [Set up fresh Django project locally](guides/setup-django)
 - [Connect PostgreSQL database locally](guides/setup-postgres)
