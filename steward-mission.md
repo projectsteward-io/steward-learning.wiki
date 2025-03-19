@@ -1,6 +1,6 @@
 # Steward: Mission & Vision  
 
-## Our Mission  
+## **Our Mission**  
 Steward exists to **rapidly accelerate collective bargaining and unionization efforts in the U.S.** by making **worker power visible**.  
 
 ## **The Problem**  
