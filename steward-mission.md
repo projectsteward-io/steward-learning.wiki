@@ -4,7 +4,7 @@
 Steward exists to **rapidly accelerate collective bargaining and unionization efforts in the U.S.** by making **worker power visible**.  
 
 ### The Problem  
-Workers have power in numbers, but they **can’t see that power or act on it effectively.  
+Workers have power in numbers, but they can’t see that power or act on it effectively.  
 - Employees at the same company **don’t always know each other**.  
 - They lack **a clear way to measure their collective strength**.  
 - Organizing is difficult without **visibility and coordination tools**.  
