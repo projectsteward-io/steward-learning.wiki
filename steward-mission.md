@@ -3,36 +3,60 @@
 ## **Our Mission**  
 Steward exists to **rapidly accelerate collective bargaining and unionization efforts in the U.S.** by making **worker power visible**.  
 
-## **The Problem**  
-Workers have power in numbers, but they can’t see that power or act on it effectively.  
-- Employees at the same company **don’t always know each other**.  
-- They lack **a clear way to measure their collective strength**.  
-- Organizing is difficult without **visibility and coordination tools**.  
-
-## **The Solution: Making Power Visible**  
-Steward **creates a real-time map** of worker networks—making **connections and collective strength visible for the first time.**  
-
-**How It Works:**  
-1️⃣ **Workers authenticate** to verify they are real employees.  
-2️⃣ **They appear on the Steward Map**—showing connections between workers at their location.  
-3️⃣ **Networks form**—workers can see others at their company, nearby locations, and across industries.  
-4️⃣ **Power Metrics emerge**—workers gain insight into their collective numbers and strength.  
-
-Imagine **McDonald’s workers** at one location **linking** to other McDonald’s locations.  
-Imagine a **large warehouse** with 600 employees **instantly seeing their collective power**.  
-Once workers **see** their power, they can **act on it**.  
+For decades, organizing has relied on word-of-mouth, workplace conversations, and slow, fragmented efforts. Workers know they have power in numbers—but they can’t see that power, measure it, or act on it in a coordinated way. Steward changes that.  
 
 ---
 
-# **What Comes Next?**
--  Power Becomes Visible – Workers can see their numbers & connections for the first time.
--  Power Becomes Actionable – Networks build organizing strength & negotiating power.
--  Power Leads to Action – Over time, Steward will provide tools for grievance handling, shop steward elections, and direct action.
--  Steward Complements & Accelerates Unionization – The platform empowers all workers, unionized or not, and helps unions grow stronger, faster.
+## **The Problem: Invisible Power, Limited Action**  
+Workers have collective strength, but they lack the tools to **see it, measure it, and use it effectively**.  
 
+- **No visibility:** Employees at the same company often **don’t know each other** beyond their immediate workplace.  
+- **No power metrics:** There is no clear way to **measure collective strength** across workplaces.  
+- **Difficult coordination:** Organizing is hard without **real-time communication and structured networks**.  
+- **Slow unionization processes:** Efforts to build collective power **take years** because workers **lack immediate access to organizing tools**.  
 
-** The Goal ** 
-We believe that when workers can see their power, they can use it. Steward is the tool that makes collective strength undeniable.
+Without a **clear picture of worker connections**, building power is **slow, fragmented, and difficult**.  
 
-📌 Want to contribute? → [Check the MVP Roadmap](https://github.com/projectsteward-io/steward-learning/wiki/steward-mission/mvp-checklist)
-📌 Developers, Researchers, and Organizers → Pick a Contribution Path
+---
+
+## **The Solution: Making Worker Power Visible**  
+Steward solves this problem by **building a real-time worker network map**—making **connections and collective strength visible for the first time.**  
+
+### **How It Works:**  
+1. **Workers authenticate** – Verification ensures only real employees are on the platform.  
+2. **They appear on the Steward Map** – A visual network of their co-workers and industry connections.  
+3. **Networks form** – Workers can see others at their company, nearby locations, and across industries.  
+4. **Power Metrics emerge** – Steward provides real data on collective strength, helping workers understand their influence.  
+
+### **Example Scenarios:**  
+- **McDonald’s workers** at one location can **see and connect** with workers at another location, creating a network across stores.  
+- **A warehouse with 600 workers** sees an instant visual of **how much power they hold together**—revealing their potential for bargaining and action.  
+- **Gig workers and contractors** can find others in their industry, identifying opportunities for shared action and support.  
+
+Steward transforms **abstract organizing** into **real, visible networks**, allowing workers to recognize their **true power and leverage it effectively**.  
+
+---
+
+## **What Comes Next?**  
+### **1. Power Becomes Visible**  
+Workers can see their **numbers, connections, and workplace networks** for the first time.  
+
+### **2. Power Becomes Actionable**  
+- Steward introduces tools for **messaging, network mapping, and power metrics**, giving workers **a real-time view of their collective strength**.  
+- Workers can **connect within locations, between locations, and across industries**, enabling faster and stronger organizing.  
+
+### **3. Power Leads to Action**  
+- Over time, Steward will introduce **grievance-handling systems, shop steward elections, and direct action tools** to **turn visibility into organized power**.  
+- Workers will **gain structured ways to raise concerns, track issues, and mobilize effectively**.  
+
+### **4. Steward Complements & Accelerates Unionization**  
+- Steward **empowers all workers, unionized or not**, by giving them the ability to **connect, communicate, and coordinate** in ways never before possible.  
+- The platform provides a **powerful organizing tool** that complements **traditional union efforts** while **accelerating new ones**.  
+
+---
+
+## **The Goal: Turning Visibility into Power**  
+We believe that **when workers can see their power, they can use it**. Steward is the tool that makes **collective strength undeniable**.  
+
+📌 **Want to contribute?** → [Check the MVP Roadmap](https://github.com/projectsteward-io/steward-learning/wiki/steward-mission/mvp-checklist)  
+📌 **Developers, Researchers, and Organizers** → [Pick a Contribution Path](https://github.com/projectstewa
