@@ -12,7 +12,6 @@ https://github.com/projectsteward-io/steward-platform
 - [Implement Django built-in authentication (Login/Register)](guides/django-authentication)
 - [Require users to verify workplace before accessing features](guides/user-verification)
 - [Create a user profile model (name, workplace, role)](guides/user-profile)
-- [Allow users to submit proof of employment (optional admin approval)](guides/employment-verification)
 
 ## **Step 3: Interactive Worker Map (Core MVP Feature)**
 - [Integrate Leaflet.js for interactive map](guides/map-visualization)
