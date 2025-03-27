@@ -12,12 +12,17 @@ https://github.com/projectsteward-io/steward-platform
 - [Implement Django built-in authentication (Login/Register)](guides/django-authentication)
 - [Require users to verify workplace before accessing features](guides/user-verification)
 - [Create a user profile model (name, workplace, role)](guides/user-profile)
+- [Add Google Maps Autocomplete for workplace address validation](guides/address-validation)
+- [Store latitude/longitude from selected workplace address](guides/geolocation)
+- [Normalize employer names and store as separate model (with optional autocomplete)](guides/employer-model)
 
 ## **Step 3: Interactive Worker Map (Core MVP Feature)**
 - [Integrate Leaflet.js for interactive map](guides/map-visualization)
-- [Show verified workplaces and user locations (privacy-respecting)](guides/show-locations)
-- [Allow users to see nearby workplace communities](guides/workplace-communities)
+- [Render worker locations on map from stored coordinates](guides/show-locations)
+- [Display info popups with user/employer data](guides/map-popups)
+- [Allow users to view others by shared workplace or employer](guides/workplace-communities)
 - [Enable map-based browsing of feedback, grievances, and recognition](guides/map-feedback)
+- [Respect user privacy settings for map visibility](guides/privacy-map-settings)
 
 ## **Step 4: Worker Dashboard & Submission System**
 - [Build dashboard accessible after login](guides/build-dashboard)
